@@ -1,0 +1,119 @@
+{
+  "id": "spide",
+  "name": "Spide Music",
+  "version": "1.1.0",
+  "description": "Spide Music (spidemusic.com) — музыка без Алисы: вход по ссылке из Telegram, поиск, лайки, плейлисты, чарт и радио на колонке.",
+  "author": "spide-yajarvis",
+  "homepage": "https://spidemusic.com/",
+  "kind": "lua",
+  "main": "main.lua",
+  "api": 1,
+  "category": "media",
+  "icon": "music",
+  "provides": [
+    "music"
+  ],
+  "permissions": [
+    "network",
+    "storage",
+    "timers",
+    "commands"
+  ],
+  "network_allow": [
+    "api.spidemusic.com",
+    "*.spidemusic.com",
+    "*.spide.ru",
+    "*.scdn.co",
+    "*.spotifycdn.com",
+    "api.music.yandex.net",
+    "*.music.yandex.net",
+    "*.mds-yandex.net",
+    "*.yandex.net",
+    "*.yandex.ru",
+    "*.yandex.com",
+    "192.168.0.0/16"
+  ],
+  "min_core": "0.11.0",
+  "settings": [
+    {
+      "key": "email",
+      "label": "Email от Spide",
+      "type": "text",
+      "required": false,
+      "hint": "Необязательно: можно войти через Telegram (кнопка ниже). Почта аккаунта spidemusic.com"
+    },
+    {
+      "key": "password",
+      "label": "Пароль от Spide",
+      "type": "password",
+      "required": false,
+      "hint": "Необязательно: альтернатива входу через Telegram (хранится только на колонке)"
+    },
+    {
+      "key": "quality",
+      "label": "Качество",
+      "type": "select",
+      "options": [
+        "MP3 320",
+        "MP3 128"
+      ],
+      "default": "MP3 320",
+      "required": false,
+      "hint": "Битрейт потока. 320 — лучше, 128 — экономит трафик"
+    },
+    {
+      "key": "proxy",
+      "label": "Прокси потока на ПК (не нужен)",
+      "type": "text",
+      "required": false,
+      "default": "",
+      "hint": "Оставьте пустым: колонка теперь играет сама, без компьютера. Поле только если захотите направить поток через свой прокси"
+    }
+  ],
+  "actions": [
+    {
+      "id": "tglogin",
+      "label": "Войти через Telegram"
+    },
+    {
+      "id": "tgcheck",
+      "label": "Проверить ссылку"
+    },
+    {
+      "id": "diag",
+      "label": "Диагностика"
+    },
+    {
+      "id": "diagplay",
+      "label": "Проверка mp3"
+    },
+    {
+      "id": "diagping",
+      "label": "Пинг прокси"
+    },
+    {
+      "id": "diagyt",
+      "label": "YT стрим"
+    },
+    {
+      "id": "diagfree",
+      "label": "Ссылка без заголовка"
+    },
+    {
+      "id": "diagvoice",
+      "label": "Разбор фраз"
+    },
+    {
+      "id": "check",
+      "label": "Проверить вход"
+    },
+    {
+      "id": "relogin",
+      "label": "Перелогиниться"
+    },
+    {
+      "id": "help",
+      "label": "Помощь"
+    }
+  ]
+}
